@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taniej Się Da · codzienne okazje z AliExpress na Telegramie</title>
+<meta name="description" content="Codziennie tanie, dobrze oceniane okazje z AliExpress: gadżety, dom, kuchnia, auto, prezenty. Ceny sprawdzane dla konkretnego wariantu. Dołącz za darmo do kanału na Telegramie.">
+<meta name="theme-color" content="#0E0E0E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taniej Się Da · okazje z AliExpress na Telegramie">
+<meta property="og:description" content="Codziennie tanie, dobrze oceniane okazje. Część tylko na Telegramie. Dołącz za darmo.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<style>
+:root{--lime:#C8FF2E;--bg:#0B0B0B;--card:#151515;--line:#262626;--txt:#F4F4F4;--mut:#9A9A9A;
+--hook:Impact,"Haettenschweiler","Arial Narrow Bold","Arial Black",sans-serif;
+--body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--body);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,11,11,.72);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--hook);font-size:22px;letter-spacing:.5px}
+.brand img{width:36px;height:36px;border-radius:50%}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0B0B0B;font-weight:800;border-radius:999px;padding:12px 20px;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 0 0 0 rgba(200,255,46,.5)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(200,255,46,.55)}
+.btn svg{width:20px;height:20px}
+.btn.big{font-size:20px;padding:18px 30px;font-family:var(--hook);letter-spacing:.6px;font-weight:400}
+/* hero */
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.glow{position:absolute;inset:-40% -20% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(200,255,46,.22),transparent);filter:blur(10px);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#121212;border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mut)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(200,255,46,.7);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(200,255,46,.7)}80%,100%{box-shadow:0 0 0 10px rgba(200,255,46,0)}}
+h1{font-family:var(--hook);font-weight:400;font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:.5px;margin:18px 0 18px;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:#CFCFCF;max-width:540px}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:28px}
+.note{font-size:14px;color:var(--mut)}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:26px;font-size:15px;color:#D6D6D6}
+.ticks span::before{content:"✓";color:var(--lime);font-weight:900;margin-right:7px}
+/* phone */
+.phone{position:relative;justify-self:center;width:min(330px,82vw);aspect-ratio:9/18.5;border-radius:44px;background:#000;border:10px solid #1C1C1C;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px #2c2c2c;overflow:hidden;transform:rotate(3deg)}
+.phone .bar{display:flex;align-items:center;gap:10px;padding:16px 14px 10px;border-bottom:1px solid #1f1f1f;background:#111}
+.phone .bar img{width:34px;height:34px;border-radius:50%}
+.phone .bar b{font-size:14px;display:block}.phone .bar small{font-size:11px;color:var(--mut)}
+.feed{padding:12px;display:flex;flex-direction:column;gap:12px;animation:scroll 16s linear infinite}
+@keyframes scroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.msg{background:#1A1A1A;border-radius:16px;overflow:hidden;font-size:12px}
+.msg img{width:100%;aspect-ratio:1.3;object-fit:cover;display:block}
+.msg p{padding:8px 10px}.msg p b{color:var(--lime)}
+/* sections */
+section{padding:64px 0}
+h2{font-family:var(--hook);font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1;text-transform:uppercase;letter-spacing:.5px}
+h2 em{font-style:normal;color:var(--lime)}
+.sub{color:var(--mut);margin-top:10px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);border-color:#3a3a3a}
+.ph{background:#fff;aspect-ratio:1/1;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .ph img{transform:scale(1.05)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{font-size:17px;line-height:1.25}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:var(--hook);font-weight:400;font-size:34px;color:var(--lime);letter-spacing:.4px}
+.pl{font-size:13px;color:var(--mut)}
+.variant{font-size:13px;color:var(--mut)}
+.meta{font-size:13px;color:#CFCFCF}
+.mini{margin-top:auto;padding-top:10px;font-weight:700;color:var(--lime);font-size:15px}
+.lock{position:relative;display:grid;place-items:center;text-align:center;min-height:360px;background:linear-gradient(135deg,#1a1a1a,#101010);border:1px dashed #3a3a3a}
+.lock .in{padding:28px}.lock .ic{font-size:44px}
+.lock h3{font-family:var(--hook);font-weight:400;font-size:30px;text-transform:uppercase;margin:8px 0}
+.lock p{color:var(--mut);margin-bottom:18px}
+.disc{font-size:13px;color:var(--mut);margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.step .n{font-family:var(--hook);font-size:46px;color:var(--lime);line-height:1}
+.step h3{margin:10px 0 6px;font-size:19px}.step p{color:#BDBDBD;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:1px solid var(--line);background:#121212;border-radius:999px;padding:10px 16px;font-weight:700;transition:background .15s ease,color .15s ease}
+.chip:hover{background:var(--lime);color:#0B0B0B}
+.faq{margin-top:26px;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:#BDBDBD;margin-top:10px}
+.final{margin:20px 0 90px;border-radius:30px;background:var(--lime);color:#0B0B0B;padding:56px 32px;text-align:center;position:relative;overflow:hidden}
+.final h2 em{color:#0B0B0B;text-decoration:underline;text-decoration-thickness:5px;text-underline-offset:6px}
+.final p{margin:12px auto 26px;max-width:560px;font-size:18px}
+.final .btn{background:#0B0B0B;color:var(--lime)}
+footer{border-top:1px solid var(--line);padding:28px 0 110px;color:var(--mut);font-size:13px}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+footer a{color:#DADADA;text-decoration:underline}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.sticky .btn{width:100%;justify-content:center;font-family:var(--hook);font-weight:400;font-size:19px;letter-spacing:.6px;padding:16px;box-shadow:0 12px 40px -8px rgba(0,0,0,.8)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.on{opacity:1;transform:none}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none;width:min(230px,62vw);margin-top:8px}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.top .btn{display:none}.sticky{display:block}}
+@media (max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.body{padding:12px}.price b{font-size:26px}.body h3{font-size:14px}.lock{grid-column:1/-1;min-height:260px}.hero{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><img src="avatar.png" alt="" width="36" height="36">TANIEJ SIĘ DA</a>
+  <a class="btn" href="https://t.me/taniejsieda" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.5l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3.4c.9-.3 1.6.2 1.4 1.2z"/></svg>Dołącz na Telegramie</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="glow"></div><div class="wrap">
+  <div>
+    <span class="pill"><span class="dot"></span>Nowe okazje codziennie</span>
+    <h1>Tanie znaleziska z AliExpress, <em>sprawdzone za Ciebie</em></h1>
+    <p class="lead">Codziennie przekopuję AliExpress i wrzucam na Telegram rzeczy, które naprawdę warto mieć: tanie, dobrze oceniane, z ceną sprawdzoną dla konkretnego wariantu. Ty tylko scrollujesz.</p>
+    <div class="cta-row">
+      <a class="btn big" href="https://t.me/taniejsieda" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.5l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3.4c.9-.3 1.6.2 1.4 1.2z"/></svg>DOŁĄCZ ZA DARMO →</a>
+      <span class="note">Telegram, 1 klik. Wypisujesz się kiedy chcesz.</span>
+    </div>
+    <div class="ticks"><span>Ocena 4,8+ i tysiące zamówień</span><span>Część okazji tylko na kanale</span><span>Zero spamu</span></div>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="bar"><img src="avatar.png" alt=""><div><b>Taniej Się Da</b><small>kanał · okazje dnia</small></div></div>
+    <div class="feed"><div class="msg"><img src="img/1005007170646994.webp" alt=""><p>🎄 Girlanda LED ze sztucznym bluszczem: <b>6,69 zł</b></p></div><div class="msg"><img src="img/1005010529935835.webp" alt=""><p>🚪 Uszczelka pod drzwi: <b>15,80 zł</b></p></div><div class="msg"><img src="img/1005007096946645.webp" alt=""><p>🔦 Mini latarka COB na klucze: <b>7,99 zł</b></p></div><div class="msg"><img src="img/1005006860946828.webp" alt=""><p>🍿 Mini zgrzewarka do woreczków: <b>11,32 zł</b></p></div><div class="msg"><img src="img/1005008660420186.webp" alt=""><p>🚗 Wypełniacz szpary przy fotelu w aucie: <b>12,99 zł</b></p></div><div class="msg"><img src="img/1005007170646994.webp" alt=""><p>🎄 Girlanda LED ze sztucznym bluszczem: <b>6,69 zł</b></p></div><div class="msg"><img src="img/1005010529935835.webp" alt=""><p>🚪 Uszczelka pod drzwi: <b>15,80 zł</b></p></div><div class="msg"><img src="img/1005007096946645.webp" alt=""><p>🔦 Mini latarka COB na klucze: <b>7,99 zł</b></p></div><div class="msg"><img src="img/1005006860946828.webp" alt=""><p>🍿 Mini zgrzewarka do woreczków: <b>11,32 zł</b></p></div><div class="msg"><img src="img/1005008660420186.webp" alt=""><p>🚗 Wypełniacz szpary przy fotelu w aucie: <b>12,99 zł</b></p></div></div>
+  </div>
+</div></section>
+
+<section id="okazje"><div class="wrap">
+  <h2 class="reveal">Ostatnie <em>okazje</em></h2>
+  <p class="sub reveal">Tak wyglądają dropy na kanale. Linki do produktów (i więcej okazji każdego dnia) są na Telegramie.</p>
+  <div class="grid">
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007170646994.webp" alt="Girlanda LED ze sztucznym bluszczem" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🎄 Girlanda LED ze sztucznym bluszczem</h3>
+          <div class="price"><b>6,69 zł</b></div>
+          <span class="variant">bluszcz, 2 m, 20 LED</span>
+          <div class="meta">★ 4,9 · 60 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005010529935835.webp" alt="Uszczelka pod drzwi" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🚪 Uszczelka pod drzwi</h3>
+          <div class="price"><b>15,80 zł</b></div>
+          <span class="variant">szara</span>
+          <div class="meta">★ 4,9 · 100 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007096946645.webp" alt="Mini latarka COB na klucze" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🔦 Mini latarka COB na klucze</h3>
+          <div class="price"><b>7,99 zł</b></div>
+          <span class="variant">J031, akumulatorowa</span>
+          <div class="meta">★ 4,9 · 20 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005006860946828.webp" alt="Mini zgrzewarka do woreczków" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🍿 Mini zgrzewarka do woreczków</h3>
+          <div class="price"><b>11,32 zł</b></div>
+          <span class="variant">biała</span>
+          <div class="meta">★ 4,9 · 100 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005008660420186.webp" alt="Wypełniacz szpary przy fotelu w aucie" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🚗 Wypełniacz szpary przy fotelu w aucie</h3>
+          <div class="price"><b>12,99 zł</b></div>
+          <span class="variant">czarny</span>
+          <div class="meta">★ 4,9 · 80 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007170764896.webp" alt="Czyścik do ekranu 2 w 1" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>📱 Czyścik do ekranu 2 w 1</h3>
+          <div class="price"><b>10,23 zł</b></div>
+          <span class="variant">szary</span>
+          <div class="meta">★ 4,9 · 20 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007876013184.webp" alt="Wielofunkcyjne nożyce kuchenne" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>✂️ Wielofunkcyjne nożyce kuchenne</h3>
+          <div class="price"><b>11,02 zł</b></div>
+          
+          <div class="meta">★ 4,8 · 40 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007540150217.webp" alt="Kosz na śmieci do auta" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🗑️ Kosz na śmieci do auta</h3>
+          <div class="price"><b>13,89 zł</b></div>
+          <span class="variant">czarny</span>
+          <div class="meta">★ 4,9 · 50 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="ph"><img src="img/1005007805404956.webp" alt="Regulowany otwieracz do słoików" loading="lazy" width="640" height="640"></div>
+        <div class="body">
+          <h3>🫙 Regulowany otwieracz do słoików</h3>
+          <div class="price"><b>14,59 zł</b></div>
+          
+          <div class="meta">★ 4,9 · 20 tys.+ zamówień</div>
+          <a class="mini" href="https://t.me/taniejsieda" rel="noopener">Link na Telegramie →</a>
+        </div>
+      </article>
+    <article class="card lock reveal"><div class="in">
+      <div class="ic">🔒</div><h3>Ta okazja jest tylko na Telegramie</h3>
+      <p>Część znalezisk wrzucam wyłącznie na kanał. Nie ma ich w rolkach ani tutaj.</p>
+      <a class="btn" href="https://t.me/taniejsieda" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.5l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3.4c.9-.3 1.6.2 1.4 1.2z"/></svg>Zobacz na kanale</a>
+    </div></article>
+  </div>
+  <p class="disc">Ceny z 09.12 z AliExpress (dla podanego wariantu). Mogą się zmienić; przy zamówieniu poniżej 40 zł AliExpress może doliczyć dostawę. #reklama</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal">Jak wybieram <em>okazje</em></h2>
+  <div class="steps">
+    <div class="step reveal"><div class="n">01</div><h3>Sprawdzam konkretny wariant</h3><p>Wyszukiwarka AliExpress pokazuje cenę najtańszej opcji, często akcesorium. Ja klikam warianty i podaję cenę tego, co widać na zdjęciu.</p></div>
+    <div class="step reveal"><div class="n">02</div><h3>Tylko sprawdzone produkty</h3><p>Biorę rzeczy z wysoką oceną i tysiącami zamówień. Gdy porównuję z Allegro, patrzę na najtańszą podobną ofertę, nie na najdroższą.</p></div>
+    <div class="step reveal"><div class="n">03</div><h3>Uczciwie i bez ściemy</h3><p>Linki są afiliacyjne: płacisz tyle samo, ja dostaję małą prowizję. Zawsze podaję datę ceny i oznaczam #reklama.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal">Szukaj po <em>kategoriach</em></h2>
+  <p class="sub reveal">Na kanale każda okazja ma hashtag. Klikasz i widzisz wszystkie z danej kategorii albo przedziału cenowego.</p>
+  <div class="chips reveal"><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#kuchnia</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#dom</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#auto</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#zwierzęta</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#elektronika</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#gadżety</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#święta</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#prezenty</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#do10zł</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#do20zł</a><a class="chip" href="https://t.me/taniejsieda" rel="noopener">#do50zł</a></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal">Pytania</h2>
+  <div class="faq">
+    <details class="reveal"><summary>Czy to coś kosztuje?</summary><p>Nie. Kanał jest darmowy, a dołączenie zajmuje jeden klik. Nie musisz nic kupować.</p></details>
+    <details class="reveal"><summary>Co to znaczy „link afiliacyjny”?</summary><p>Jeśli kupisz coś przez link z kanału, AliExpress płaci mi małą prowizję. Cena dla Ciebie jest dokładnie taka sama.</p></details>
+    <details class="reveal"><summary>Czy ceny są aktualne?</summary><p>Podaję cenę z dnia sprawdzenia. Na AliExpress ceny zmieniają się często, więc przed zakupem sprawdź cenę i wariant w koszyku.</p></details>
+    <details class="reveal"><summary>A dostawa?</summary><p>Przy tanich zamówieniach (poniżej ok. 40 zł) AliExpress może doliczyć dostawę. Zwykle paczka idzie ok. 5–10 dni, przy każdej okazji podaję szacunek.</p></details>
+    <details class="reveal"><summary>Nie mam Telegrama. Co zrobić?</summary><p>Telegram to darmowy komunikator (Android, iPhone, komputer). Po kliknięciu przycisku pokaże się kanał, a jeśli nie masz aplikacji, możesz ją pobrać ze sklepu.</p></details>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="final reveal">
+  <h2>Nie przegap <em>kolejnej</em> okazji</h2>
+  <p>Codziennie nowe znaleziska, część tylko na kanale. Dołącz i włącz powiadomienia.</p>
+  <a class="btn big" href="https://t.me/taniejsieda" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.5l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3.4c.9-.3 1.6.2 1.4 1.2z"/></svg>DOŁĄCZ NA TELEGRAMIE →</a>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <div>© Taniej Się Da · <a href="https://t.me/taniejsieda">Telegram</a> · <a href="https://www.instagram.com/taniejsieda/">Instagram</a></div>
+  <div>Strona zawiera linki afiliacyjne (#reklama). Nie jesteśmy powiązani z AliExpress ani Alibaba Group. Ceny i dostępność mogą się zmienić. Strona nie używa ciasteczek ani narzędzi śledzących.</div>
+</div></footer>
+
+<div class="sticky"><a class="btn" href="https://t.me/taniejsieda" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.7c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.5l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3.4c.9-.3 1.6.2 1.4 1.2z"/></svg>DOŁĄCZ NA TELEGRAMIE →</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
