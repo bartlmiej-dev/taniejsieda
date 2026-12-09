@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bartlmiej-dev.github.io/taniejsieda/sitemap.xml
